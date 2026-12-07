@@ -1,0 +1,43 @@
+<section class="about-page">
+  <header class="about-head">
+    <p class="eyebrow reveal">About · 关于</p>
+    <h1 class="reveal">关于我，<br>以及这个小小的角落。</h1>
+  </header>
+
+  <div class="about-grid">
+    <aside class="about-aside reveal">
+      <figure class="portrait">
+        <img src="{{avatar}}" alt="{{author}}的头像插画" width="480" height="480">
+      </figure>
+      <p class="portrait-caption">自画像 · 抽象版本</p>
+      <dl class="about-facts">
+        <div><dt>名字</dt><dd>{{author}}</dd></div>
+        <div><dt>写作</dt><dd>生活 · 阅读 · 城市</dd></div>
+        <div><dt>更新</dt><dd>不定期</dd></div>
+        <div><dt>坐标</dt><dd>互联网</dd></div>
+      </dl>
+    </aside>
+
+    <div class="about-prose">
+      <p class="about-lead">你好，我是{{author}}。大多数时候，我过着一种普通而具体的生活：工作、做饭、读几页书，在傍晚出门走一段路。</p>
+      <p>这个博客，是我留给这些日常的一小块空地。不急着得出结论，也不试图说服谁，只是把那些稍纵即逝的感受、读过的句子和走过的路，认真地放在这里。</p>
+
+      <h2>我在写什么</h2>
+      <p>这里大致会有三类文字：关于日常的生活随笔，关于书籍的阅读笔记，以及关于城市与空间的观察。它们没有固定的更新频率，也不会追赶什么热点。比起「输出」，我更愿意把写作当成一种整理：把生活里散落的线头，慢慢收拢到一起。</p>
+      <p>如果一定要说一个主题，大概是：<em>如何在喧闹的世界里，保留一点自己的节奏。</em></p>
+
+      <h2>为什么叫「留白」</h2>
+      <p>留白不是空无一物。它是画面里没有被填满的部分，是句号之后的一点停顿，是让呼吸可以落下来的地方。</p>
+      <p>我希望这个网站也是这样：干净、安静，有一点慢。没有弹窗，没有自动播放，也没有催着你往下滑的进度条。你可以在某一篇文章前停下来，读几行字，然后回到自己的生活里。</p>
+
+      <h2>关于本站</h2>
+      <p>这是一个纯静态的个人网站，使用 HTML、CSS 和一些简单的 JavaScript 写成。没有广告，没有追踪，没有评论区。它托管在 GitHub Pages 上，文章用 Markdown 写作，再由一个小脚本生成页面。</p>
+      <p>字体来自你的系统，图片是手绘的矢量图。它很轻，也希望能一直这样轻下去。</p>
+
+      <div class="about-contact">
+        <p class="contact-kicker">保持联系</p>
+        {{contact_html}}
+      </div>
+    </div>
+  </div>
+</section>

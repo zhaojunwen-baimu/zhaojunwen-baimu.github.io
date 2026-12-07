@@ -1,0 +1,22 @@
+<section class="page-head">
+  <p class="eyebrow reveal">Archive · 索引</p>
+  <div class="page-head-row">
+    <h1 class="reveal">文章归档</h1>
+    <p class="page-count reveal">{{post_count}}<span>篇</span></p>
+  </div>
+  <p class="page-lede reveal">所有被认真写下的字，按时间排列。也可以按标签，找到你感兴趣的那一部分。</p>
+</section>
+
+<section class="archive">
+  {{years_html}}
+</section>
+
+<section class="tag-section">
+  <div class="section-head">
+    <h2><span class="section-num">∞</span>按标签浏览</h2>
+    <p class="section-meta">共 {{tag_count}} 个</p>
+  </div>
+  <div class="tag-cloud">
+    {{tags_html}}
+  </div>
+</section>

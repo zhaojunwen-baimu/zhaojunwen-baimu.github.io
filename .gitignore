@@ -1,0 +1,9 @@
+# 本地构建产物不是秘密，但要忽略系统垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+.preview/
+*.log

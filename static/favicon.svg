@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="留白">
+  <rect width="64" height="64" rx="6" fill="#f6f4ee"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="2" fill="none" stroke="#9a4b2f" stroke-width=".8"/>
+  <text x="32" y="38" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Songti SC','STSong','SimSun',Georgia,serif"
+        font-size="34" fill="#1d1c19">留</text>
+</svg>

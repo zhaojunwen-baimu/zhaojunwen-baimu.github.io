@@ -1,0 +1,61 @@
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span> Personal notes · {{established}}</p>
+    <h1 class="hero-title reveal">把日子，过成<br><span class="hero-em">缓慢</span>的句子。</h1>
+    <p class="hero-lede reveal">{{intro}}</p>
+    <a class="hero-cta reveal" href="#writing">
+      <span>开始阅读</span>
+      <span class="cta-circle" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"></path></svg>
+      </span>
+    </a>
+  </div>
+
+  <aside class="hero-aside reveal" aria-label="博客便签">
+    <figure class="note">
+      <div class="note-top">
+        <span>NOTE / 001</span>
+        <span>{{established}}</span>
+      </div>
+      <blockquote>写作，<br>是把散落的日子<br>重新安放。</blockquote>
+      <figcaption>
+        <span class="note-rule" aria-hidden="true"></span>
+        <span>{{author_en}} · 个人博客</span>
+      </figcaption>
+    </figure>
+    <p class="hero-now"><span class="now-label">此刻</span>{{now}}</p>
+  </aside>
+</section>
+
+<section class="writing" id="writing">
+  <div class="section-head">
+    <h2><span class="section-num">01</span>最近写下</h2>
+    <p class="section-meta">共 {{post_count}} 篇 · 不定期更新</p>
+  </div>
+
+  <div class="post-list">
+    {{posts_html}}
+  </div>
+
+  <div class="section-more">
+    <a class="text-link" href="{{root}}archive.html">
+      查看全部文章
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</section>
+
+<section class="home-about">
+  <div class="home-about-label">
+    <span class="section-num">02</span>
+    <p>关于</p>
+  </div>
+  <div class="home-about-body">
+    <p class="home-about-lead">你好，我是 <em>{{author}}</em>。</p>
+    <p>我在这个小小的角落里，记录生活里那些容易被忽略的部分：一段散步、一本书、一次缓慢的早餐。不追逐热闹，只希望把眼前的每一天，过得具体一点。</p>
+    <a class="text-link" href="{{root}}about.html">
+      认识我
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</section>

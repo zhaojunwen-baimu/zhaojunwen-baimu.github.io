@@ -1,0 +1,39 @@
+<article class="post">
+  <header class="post-header">
+    <a class="back-link" href="{{root}}index.html#writing">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+      全部文章
+    </a>
+    <div class="post-meta">
+      <span class="post-category">{{category}}</span>
+      <span class="meta-dot" aria-hidden="true"></span>
+      <time datetime="{{date_iso}}">{{date_display}}</time>
+      <span class="meta-dot" aria-hidden="true"></span>
+      <span>{{reading_time}} 分钟阅读</span>
+    </div>
+    <h1 class="post-title">{{title}}</h1>
+    <p class="post-dek">{{summary}}</p>
+    <div class="post-tags" aria-label="文章标签">{{tags_html}}</div>
+  </header>
+
+  <div class="post-body" data-post-body>
+    {{content}}
+  </div>
+
+  <footer class="post-footer">
+    <div class="post-signoff">
+      <span class="signoff-mark" aria-hidden="true">∎</span>
+      <p>写于 {{date_zh}}</p>
+    </div>
+
+    <nav class="post-nav" aria-label="上一篇和下一篇">
+      {{prev_html}}
+      {{next_html}}
+    </nav>
+
+    <a class="back-link post-back" href="{{root}}index.html#writing">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+      返回全部文章
+    </a>
+  </footer>
+</article>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">留白 · 抽象自画像</title>
+  <desc id="desc">米色纸张上的一枚圆形印章，中央是「留」字。</desc>
+  <rect width="480" height="480" fill="#e9e2d5"/>
+  <g fill="none" stroke="#9a4b2f">
+    <circle cx="240" cy="240" r="164" stroke-width="1" opacity=".75"/>
+    <circle cx="240" cy="240" r="150" stroke-width=".6" opacity=".32"/>
+  </g>
+  <path d="M44 240h36M400 240h36" stroke="#1d1c19" stroke-width=".8" opacity=".45"/>
+  <text x="240" y="258" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',Georgia,serif"
+        font-size="212" fill="#1d1c19">留</text>
+  <g font-family="'Cascadia Mono','SFMono-Regular',Consolas,monospace" fill="#7b756b">
+    <text x="40" y="52" font-size="10" letter-spacing="2.5">PORTRAIT / 001</text>
+    <text x="440" y="438" font-size="10" letter-spacing="2.5" text-anchor="end">LIUBAI</text>
+  </g>
+  <rect x="386" y="54" width="54" height="22" fill="none" stroke="#9a4b2f" stroke-width=".8"/>
+  <text x="413" y="69" text-anchor="middle" font-family="'Songti SC','STSong','SimSun',serif"
+        font-size="11" fill="#9a4b2f" letter-spacing="2">留白</text>
+  <circle cx="240" cy="410" r="2" fill="#9a4b2f"/>
+</svg>
