@@ -417,7 +417,7 @@ def make_about(site: dict[str, Any], base_url: str) -> str:
 
 
 def make_404(site: dict[str, Any], base_url: str) -> str:
-    content = render("404.html", root="")
+    content = render("404.html", root="/")
     return make_page(
         site,
         base_url,
@@ -426,6 +426,7 @@ def make_404(site: dict[str, Any], base_url: str) -> str:
         meta_description="这一页走丢了。",
         content=content,
         path="404.html",
+        root="/",
     )
 
 
