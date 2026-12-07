@@ -75,15 +75,18 @@ summary: 一句话介绍这篇文章，会显示在列表和搜索结果里。
 
 ## 部署到 GitHub Pages
 
-网站是纯静态文件，`main` 分支根目录即可直接发布。若使用 GitHub CLI：
+本仓库已经启用 GitHub Pages：`main` 分支根目录，访问地址为 <https://zhaojunwen-baimu.github.io/>。
+
+以后更新文章时：
 
 ```bash
-gh auth login
-gh repo create zhaojunwen-baimu.github.io --public --source=. --remote=origin --push
-gh api -X POST repos/zhaojunwen-baimu/zhaojunwen-baimu.github.io/pages -f source[branch]=main -f source[path]=/
+python build.py
+git add -A
+git commit -m "Update blog"
+git push
 ```
 
-也可以直接在 GitHub 仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，分支选 `main`，目录选 `/ (root)`。
+然后在仓库的 **Settings → Pages** 中确认来源是 **Deploy from a branch**，分支 `main`，目录 `/ (root)`。若不希望公开源码，也可以只把生成的静态文件放到单独仓库。
 
 ## 版权
 
